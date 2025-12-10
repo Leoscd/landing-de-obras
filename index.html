@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arq. Leo Diaz - Dirección Técnica de Obras</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <a href="#inicio">Arq. Leo Diaz</a>
+        </div>
+        <nav class="main-nav">
+            <a href="#proyectos">Proyectos</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero-section">
+            <div class="hero-content">
+                <h1>Dirección Técnica y Gestión de Obras</h1>
+                <p>Más de 15 años de experiencia transformando diseños en realidad.</p>
+            </div>
+        </section>
+
+        <section id="proyectos" class="portfolio-section">
+            <h2>Proyectos Destacados</h2>
+            <div class="portfolio-grid">
+                <!-- Cada item ahora tiene un data-project-id -->
+                <div class="portfolio-item" data-project-id="proyecto1">
+                    <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?q=80&w=2574&auto=format&fit=crop" alt="Proyecto 1">
+                    <div class="item-overlay"><h3>Vivienda Unifamiliar</h3></div>
+                </div>
+                <div class="portfolio-item" data-project-id="proyecto2">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=2670&auto=format&fit=crop" alt="Proyecto 2">
+                    <div class="item-overlay"><h3>Edificio Residencial</h3></div>
+                </div>
+                <div class="portfolio-item" data-project-id="proyecto3">
+                    <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?q=80&w=2670&auto=format&fit=crop" alt="Proyecto 3">
+                    <div class="item-overlay"><h3>Oficinas Corporativas</h3></div>
+                </div>
+                <div class="portfolio-item" data-project-id="proyecto4">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2670&auto=format&fit=crop" alt="Proyecto 4">
+                    <div class="item-overlay"><h3>Remodelación Comercial</h3></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicios" class="services-section">
+            <div class="services-content">
+                <h2>Servicios</h2>
+                <ul>
+                    <li>Dirección Técnica de Obras</li>
+                    <li>Elaboración de Documentación</li>
+                    <li>Cronogramas y Planificación</li>
+                    <li>Presupuestos y Control de Costos</li>
+                    <li>Asesoramiento Técnico Especializado</li>
+                </ul>
+                 <h2>Preguntas Frecuentes</h2>
+                <div class="faq">
+                    <h4>¿Cuál es el alcance de la Dirección Técnica?</h4>
+                    <p>Mi rol es ser tus ojos en la obra, asegurando que el proyecto se construya según los planos, en tiempo, presupuesto y con la máxima calidad.</p>
+                </div>
+                 <div class="faq">
+                    <h4>¿Cómo es el proceso de contratación?</h4>
+                    <p>Comienza con una reunión para entender tu proyecto. Luego presento una propuesta de honorarios y, si estás de acuerdo, elaboramos un contrato y comenzamos a planificar.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact-section">
+            <h2>¿Listo para empezar tu proyecto?</h2>
+            <p>Envíame tu consulta y coordinemos una reunión.</p>
+            <div class="contact-form-container">
+                <form action="#" method="POST">
+                    <input type="text" name="nombre" placeholder="Tu Nombre" required>
+                    <input type="email" name="email" placeholder="Tu Email" required>
+                    <textarea name="mensaje" placeholder="Tu Mensaje" rows="5" required></textarea>
+                    <button type="submit" class="cta-button">Enviar Mensaje</button>
+                </form>
+            </div>
+            <footer class="main-footer-contact">
+                <p>Arq. Leo Diaz</p>
+                <p><a href="mailto:leo@leo.com">leo@leo.com</a> | Tel: 38149593937</p>
+                <div class="social-links">
+                    <a href="https://linkedin.com/in/leo-arq" target="_blank">LinkedIn</a>
+                    <a href="https://instagram.com/soyleo.ai" target="_blank">Instagram</a>
+                </div>
+            </footer>
+        </section>
+
+    </main>
+
+    <!-- Project Viewer Element -->
+    <div id="project-viewer" class="project-viewer">
+        <button id="close-viewer" class="close-viewer">&times;</button>
+        <div id="viewer-container" class="viewer-container">
+            <!-- Project images will be loaded here by JavaScript -->
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

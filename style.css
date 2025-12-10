@@ -1,0 +1,302 @@
+/* General Body & Typography */
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #111;
+    color: #fff;
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, a {
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+p {
+    font-weight: 300;
+    line-height: 1.6;
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #aaa;
+}
+
+section {
+    min-height: 100vh;
+    padding: 100px 5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Header */
+.main-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 90%;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(17, 17, 17, 0.8);
+    backdrop-filter: blur(10px);
+    z-index: 100;
+}
+
+.main-header .logo a {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.main-nav a {
+    margin-left: 30px;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1444858291040-5c7f7fa2a662?q=80&w=2670&auto=format&fit=crop') no-repeat center center;
+    background-size: cover;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+}
+
+/* Portfolio Section */
+.portfolio-section {
+    background-color: #000;
+    justify-content: flex-start;
+}
+
+.portfolio-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+.portfolio-item {
+    height: 300px;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.portfolio-item:hover img {
+    transform: scale(1.05);
+}
+
+.item-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    /* Make h3 visible on hover */
+    display: flex;
+    align-items: flex-end;
+}
+
+.portfolio-item:hover .item-overlay {
+    opacity: 1;
+}
+
+.item-overlay h3 {
+    margin: 0;
+    font-size: 1.5rem;
+    transform: translateY(20px);
+    transition: transform 0.3s ease;
+}
+
+.portfolio-item:hover .item-overlay h3 {
+    transform: translateY(0);
+}
+
+
+/* Project Viewer */
+.project-viewer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.95);
+    z-index: 200;
+    display: none; /* Hidden by default */
+    align-items: center;
+    justify-content: center;
+}
+
+.project-viewer.active {
+    display: flex; /* Shown when active */
+}
+
+.close-viewer {
+    position: fixed;
+    top: 30px;
+    right: 30px;
+    font-size: 3rem;
+    color: #fff;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    z-index: 210;
+}
+
+.viewer-container {
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    height: 80vh;
+    padding: 0 5vw;
+    gap: 20px;
+}
+
+.viewer-container::-webkit-scrollbar {
+    height: 8px;
+    background: #333;
+}
+.viewer-container::-webkit-scrollbar-thumb {
+    background: #888;
+}
+
+.viewer-item {
+    flex: 0 0 auto;
+    height: 100%;
+    scroll-snap-align: center;
+}
+
+.viewer-item img {
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+}
+
+
+/* Services Section */
+.services-section {
+    background-color: #1a1a1a;
+    text-align: center;
+}
+
+.services-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+.services-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+}
+.services-content ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 50px;
+}
+.services-content ul li {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    font-weight: 300;
+}
+.faq {
+    text-align: left;
+    margin-top: 20px;
+    border-top: 1px solid #444;
+    padding-top: 20px;
+}
+.faq h4 {
+    margin: 0 0 10px 0;
+    font-size: 1.2rem;
+}
+
+
+/* Contact Section */
+.contact-section {
+    background-color: #050505;
+    text-align: center;
+}
+
+.contact-section h2 {
+    font-size: 2.5rem;
+}
+
+.contact-form-container {
+    max-width: 600px;
+    margin: 40px auto;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    background: #222;
+    border: 1px solid #444;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+}
+
+.cta-button {
+    background-color: #fff;
+    color: #111;
+    padding: 15px 30px;
+    border: none;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #ddd;
+    color: #000;
+}
+
+.main-footer-contact {
+    margin-top: 50px;
+    border-top: 1px solid #333;
+    padding-top: 30px;
+}
+.main-footer-contact p {
+    margin: 5px 0;
+}
+
+.social-links {
+    margin-top: 20px;
+}
+
+.social-links a {
+    margin: 0 15px;
+    font-weight: 600;
+}
